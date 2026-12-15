@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación de Promoción 2026 - Brisneli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --morado-oscuro: #4a1564;
+            --morado-medio: #7b2cbf;
+            --lila-suave: #f3e5f5;
+            --lila-fondo: #faf5fc;
+            --dorado: #d4af37;
+            --dorado-claro: #f3e5ab;
+            --texto: #33223d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: radial-gradient(circle at top, #f8ebfc 0%, #e1bee7 100%);
+            color: var(--texto);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 12px;
+        }
+
+        .tarjeta {
+            background: #ffffff;
+            max-width: 540px;
+            width: 100%;
+            border-radius: 24px;
+            border: 3px solid var(--dorado);
+            box-shadow: 0 20px 50px rgba(74, 21, 100, 0.25);
+            overflow: hidden;
+            position: relative;
+            text-align: center;
+            padding: 36px 24px;
+            animation: aparecer 1s ease-out;
+        }
+
+        .tarjeta::before {
+            content: "";
+            position: absolute;
+            inset: 8px;
+            border: 1.5px solid var(--dorado-claro);
+            border-radius: 18px;
+            pointer-events: none;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .institucion {
+            font-family: 'Cinzel', serif;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            color: var(--morado-oscuro);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .nombre-ie {
+            font-family: 'Cinzel', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--morado-medio);
+            margin-bottom: 16px;
+        }
+
+        .badge-promo {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--morado-oscuro), var(--morado-medio));
+            color: #fff;
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            border: 1px solid var(--dorado);
+            margin-bottom: 8px;
+        }
+
+        .nombre-promo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--dorado);
+            text-shadow: 0 1px 1px rgba(0,0,0,0.15);
+            letter-spacing: 1px;
+            margin-bottom: 22px;
+        }
+
+        .marco-foto {
+            width: 170px;
+            height: 170px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(135deg, var(--dorado), var(--morado-medio), var(--dorado));
+            box-shadow: 0 8px 20px rgba(123, 44, 191, 0.25);
+        }
+
+        .marco-foto img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background-color: var(--lila-suave);
+            display: block;
+        }
+
+        .titulo-invitacion {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.8rem;
+            color: var(--morado-medio);
+            line-height: 1.1;
+            margin-bottom: 8px;
+        }
+
+        .familia {
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: var(--morado-oscuro);
+            margin-bottom: 14px;
+        }
+
+        .mensaje {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #4a3b54;
+            max-width: 420px;
+            margin: 0 auto 14px;
+        }
+
+        .nombre-egresada {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.6rem;
+            color: var(--morado-oscuro);
+            text-shadow: 1px 2px 4px rgba(212, 175, 55, 0.4);
+            margin: 6px 0 22px;
+        }
+
+        .detalles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .detalle-caja {
+            background: var(--lila-fondo);
+            border: 1.5px solid var(--dorado);
+            border-radius: 14px;
+            padding: 14px 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .detalle-etiqueta {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--morado-medio);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .detalle-valor {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--morado-oscuro);
+        }
+
+        .detalle-sub {
+            font-size: 0.78rem;
+            color: #665273;
+            margin-top: 2px;
+        }
+
+        .contador-seccion {
+            background: linear-gradient(135deg, var(--morado-oscuro), #6a1b9a);
+            color: #fff;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 24px;
+            border: 1px solid var(--dorado);
+        }
+
+        .contador-titulo {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--dorado-claro);
+            margin-bottom: 10px;
+        }
+
+        .contador-grid {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .tiempo-bloque {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 10px;
+            padding: 8px 12px;
+            min-width: 62px;
+        }
+
+        .tiempo-numero {
+            font-size: 1.4rem;
+            font-weight: 700;
+            display: block;
+        }
+
+        .tiempo-texto {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            opacity: 0.9;
+        }
+
+        .video-contenedor {
+            margin-bottom: 24px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid var(--dorado);
+            background: #000;
+        }
+
+        .video-contenedor video {
+            width: 100%;
+            display: block;
+            max-height: 420px;
+        }
+
+        .acciones {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 14px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(74, 21, 100, 0.25);
+        }
+
+        .btn-primario {
+            background: linear-gradient(135deg, var(--morado-medio), var(--morado-oscuro));
+            color: #fff;
+            border: 1.5px solid var(--dorado);
+        }
+
+        .btn-secundario {
+            background: #fff;
+            color: var(--morado-oscuro);
+            border: 1.5px solid var(--morado-medio);
+        }
+
+        .cierre {
+            font-size: 0.9rem;
+            font-style: italic;
+            color: #5a4666;
+            margin-bottom: 14px;
+        }
+
+        .pie-esperamos {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--morado-oscuro), var(--morado-medio), var(--morado-oscuro));
+            color: #fff;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            padding: 10px 32px;
+            border-radius: 50px;
+            border: 1.5px solid var(--dorado);
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 440px) {
+            .detalles-grid {
+                grid-template-columns: 1fr;
+            }
+            .nombre-egresada {
+                font-size: 3rem;
+            }
+            .contador-grid {
+                gap: 8px;
+            }
+            .tiempo-bloque {
+                min-width: 54px;
+                padding: 6px 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="tarjeta">
+        <p class="institucion">Institución Educativa</p>
+        <h1 class="nombre-ie">“MARÍA AUXILIADORA”</h1>
+
+        <div class="badge-promo">PROMOCIÓN 2026</div>
+        <div class="nombre-promo">«TUPANANCHISKAMA»</div>
+
+        <!-- Opcional: Si subes una foto llamada foto.jpg al repositorio, se mostrará aquí -->
+        <div class="marco-foto" id="contenedor-foto">
+            <img src="foto.jpg" alt="Brisneli - Promoción 2026" onerror="document.getElementById('contenedor-foto').style.display='none'">
+        </div>
+
+        <h2 class="titulo-invitacion">Invitación</h2>
+        <p class="familia">La Familia Ventocilla Inche</p>
+
+        <p class="mensaje">
+            Tiene el agrado de invitarles a la ceremonia de graduación y fiesta de promoción de su adorada hijita:
+        </p>
+
+        <div class="nombre-egresada">Brisneli</div>
+
+        <section class="detalles-grid">
+            <div class="detalle-caja">
+                <span class="detalle-etiqueta">Fecha</span>
+                <span class="detalle-valor">Viernes 18</span>
+                <span class="detalle-sub">Diciembre 2026</span>
+            </div>
+            <div class="detalle-caja">
+                <span class="detalle-etiqueta">Hora</span>
+                <span class="detalle-valor">2:00 p. m.</span>
+                <span class="detalle-sub">Hora exacta</span>
+            </div>
+            <div class="detalle-caja">
+                <span class="detalle-etiqueta">Lugar</span>
+                <span class="detalle-valor">Recepciones</span>
+                <span class="detalle-sub">Local Ralusa</span>
+            </div>
+        </section>
+
+        <section class="contador-seccion">
+            <div class="contador-titulo">Faltan para la ceremonia</div>
+            <div class="contador-grid" id="contador">
+                <div class="tiempo-bloque">
+                    <span class="tiempo-numero" id="dias">00</span>
+                    <span class="tiempo-texto">Días</span>
+                </div>
+                <div class="tiempo-bloque">
+                    <span class="tiempo-numero" id="horas">00</span>
+                    <span class="tiempo-texto">Horas</span>
+                </div>
+                <div class="tiempo-bloque">
+                    <span class="tiempo-numero" id="minutos">00</span>
+                    <span class="tiempo-texto">Min</span>
+                </div>
+                <div class="tiempo-bloque">
+                    <span class="tiempo-numero" id="segundos">00</span>
+                    <span class="tiempo-texto">Seg</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opcional: Si subes el video como video.mp4 al repositorio, aparecerá aquí -->
+        <div class="video-contenedor" id="caja-video">
+            <video controls playsinline preload="metadata" onerror="document.getElementById('caja-video').style.display='none'">
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="acciones">
+            <!-- Reemplaza el enlace de Google Maps con la ubicación exacta del Local Ralusa -->
+            <a class="btn btn-primario" href="https://www.google.com/maps/search/?api=1&query=Local+de+Recepciones+Ralusa" target="_blank" rel="noopener">
+                Ver ubicación en Google Maps
+            </a>
+            <!-- Reemplaza 51999999999 por tu número de WhatsApp con código de país -->
+            <a class="btn btn-secundario" href="https://wa.me/51999999999?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20la%20graduaci%C3%B3n%20de%20Brisneli%20este%2018%20de%20diciembre." target="_blank" rel="noopener">
+                Confirmar asistencia por WhatsApp
+            </a>
+        </div>
+
+        <p class="cierre">
+            Compartamos juntos la alegría de culminar una hermosa etapa de su infancia y el comienzo de nuevas ilusiones y sueños. Será una felicidad contar con su presencia en este hermoso e inolvidable momento.
+        </p>
+
+        <div class="pie-esperamos">¡Los esperamos con mucho cariño!</div>
+    </main>
+
+    <script>
+        const fechaEvento = new Date("2026-12-18T14:00:00-05:00").getTime();
+
+        function actualizarContador() {
+            const ahora = new Date().getTime();
+            const diferencia = fechaEvento - ahora;
+
+            if (diferencia <= 0) {
+                document.getElementById("contador").innerHTML = "<strong>¡Hoy es el gran día!</strong>";
+                return;
+            }
+
+            const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+            const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+            const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+
+            document.getElementById("dias").textContent = String(dias).padStart(2, "0");
+            document.getElementById("horas").textContent = String(horas).padStart(2, "0");
+            document.getElementById("minutos").textContent = String(minutos).padStart(2, "0");
+            document.getElementById("segundos").textContent = String(segundos).padStart(2, "0");
+        }
+
+        actualizarContador();
+        setInterval(actualizarContador, 1000);
+    </script>
+</body>
+</html>
